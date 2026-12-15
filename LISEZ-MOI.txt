@@ -1,0 +1,12 @@
+LES 10 HISTOIRES D’EMILIE — LIVRE INTERACTIF
+
+Cette édition conserve les 10 photos/illustrations d’origine extraites du PDF illustré fourni.
+
+POUR UTILISER LE LIVRE :
+1. Extraire tout le contenu du ZIP dans un même dossier.
+2. Ouvrir index.html avec Chrome ou Microsoft Edge.
+3. Cliquer sur « Afficher les paroles » pour lire chaque histoire.
+4. Utiliser le lecteur audio pour écouter la narration correspondante.
+
+IMPORTANT : ne pas déplacer séparément les dossiers images et audio, ni le fichier index.html.
+Le PDF original est également inclus comme document complémentaire.
